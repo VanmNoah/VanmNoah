@@ -10,7 +10,7 @@ Based in Belgium. I enjoy solving technical problems, building practical systems
 
 ## Selected projects
 
-### Infrastructure Lab
+### [Infrastructure Lab](https://github.com/VanmNoah/infrastructure-lab-showcase)
 
 A personal Linux environment for application hosting, container deployment, monitoring and security. The portfolio runs on this infrastructure alongside existing services. Releases are checked automatically before deployment.
 
@@ -30,7 +30,7 @@ A completed school project with an Arduino Nano, a custom circuit board and a to
 
 A conceptual simulation is available in my portfolio. Original project documentation is being collected.
 
-The project repositories are private while their documentation and disclosure are reviewed.
+The Infrastructure Lab showcase is public. Original application source and operational repositories remain private while documentation and disclosure are reviewed.
 
 ## Technical background
 
