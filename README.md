@@ -1,43 +1,59 @@
 # Noah Vanmullem
 
-**IT & Technology | Software Development · Infrastructure · Electronics**
+**IT infrastructure, software development and electronics**
 
-Based in Belgium. I enjoy building practical technical solutions, understanding how systems work and improving the way they operate.
+Based in Belgium. I enjoy solving technical problems, building practical systems and understanding how hardware and software work together.
 
-I combine hands-on IT operations experience with personal software projects, networking labs and an educational background in electricity and electronics.
-
-## What I work with
-
-| Area | Technologies and experience |
-| --- | --- |
-| Software development | JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS |
-| Backend and databases | API development, Node.js, MySQL, authentication |
-| IT infrastructure | DNS, hosting configuration, Linux, Windows, VMware |
-| Networking | TCP/IP, subnetting, VLANs, DHCP, routing and switching |
-| Electronics | Arduino, microcontrollers, custom PCB design, hardware troubleshooting |
+[Explore my engineering portfolio](https://noah.vmco.be/)  
+[English profile](https://noah.vmco.be/profile)  
+[Nederlands profiel](https://noah.vmco.be/nl/profile)
 
 ## Selected projects
 
-| Project | Focus | Status |
-| --- | --- | --- |
-| Interactive engineering portfolio | React, TypeScript and PCB-inspired navigation | In development |
-| VMco platform | Full-stack web application, authentication, dashboards and MySQL | Historical personal project |
-| Smart wheelchair information system | Arduino Nano, custom PCB, touchscreen, battery monitoring and maintenance alerts | Completed school project; documentation pending |
-| Virtual infrastructure lab | VMware, Windows, Linux and network configuration | Personal learning projects |
+### Infrastructure Lab
 
-Project source code and documentation will be shared here as they are reviewed and prepared for publication.
+A personal Linux environment for application hosting, container deployment, monitoring and security. The portfolio runs on this infrastructure alongside existing services. Releases are checked automatically before deployment.
+
+Technologies. Ubuntu, Docker, Nginx, GitHub Actions, systemd, Uptime Kuma and Netdata.
+
+### Engineering Portfolio
+
+An interactive portfolio with circuit board navigation, a technical skills overview and bilingual content. The website includes a recruiter view and downloadable CVs.
+
+Technologies. Next.js, React, TypeScript, Playwright and Docker.
+
+The November 2026 production release passed 42 desktop and mobile browser tests. Public endpoint checks were completed successfully.
+
+### Smart Wheelchair
+
+A completed school project with an Arduino Nano, a custom circuit board and a touchscreen information interface. The original project displayed battery information, maintenance reminders and emergency notifications.
+
+A conceptual simulation is available in my portfolio. Original project documentation is being collected.
+
+The project repositories are private while their documentation and disclosure are reviewed.
+
+## Technical background
+
+| Area | Technologies and experience |
+| --- | --- |
+| Infrastructure | Linux, Windows, VMware, DNS, hosting |
+| Automation | Bash, Docker, GitHub Actions, systemd |
+| Networking | TCP/IP, subnetting, VLANs, DHCP, routing and switching |
+| Development | JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS |
+| Data | MySQL, API development, Node.js |
+| Electronics | Arduino, microcontrollers, PCB design, hardware troubleshooting |
 
 ## Practical experience
 
-- **IT operations:** DNS migrations, hosting configuration and technical documentation at Level27.
-- **Industrial technology:** equipment troubleshooting, maintenance and support for automated logistics systems at Febelco.
-- **Team coordination and instruction:** experience guiding colleagues and delivering group instruction.
+**Level27.** DNS migrations, customer hosting configuration and technical documentation.
 
-## What I am exploring next
+**Febelco.** Technical maintenance and troubleshooting in an automated logistics environment.
 
-Linux system administration, cloud infrastructure, containerisation, CI/CD and practical automation. I am particularly interested in roles that combine technical problem-solving, continuous learning and ownership.
+**Team coordination and instruction.** Experience supporting colleagues and providing group instruction.
 
-## Connect
+## What I am looking for
 
-[LinkedIn](https://www.linkedin.com/in/noah-vanm/) · [GitHub](https://github.com/VanmNoah)
+Junior technical opportunities in IT infrastructure, cloud, DevOps, networking, software development or embedded systems. I am open to training programmes and roles with room to develop my technical skills.
 
+[Connect on LinkedIn](https://www.linkedin.com/in/noah-vanm/)  
+[Visit my portfolio](https://noah.vmco.be/)
