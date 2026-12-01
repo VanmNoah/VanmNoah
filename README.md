@@ -12,7 +12,7 @@ Technical background in electricity and electronics, ICT coursework and hands-on
 | --- | --- | --- |
 | [Infrastructure Lab](https://github.com/VanmNoah/infrastructure-lab-showcase) | Linux, Docker, Nginx, monitoring, automated deployment | Architecture and operational examples |
 | [Engineering Portfolio](https://github.com/VanmNoah/engineering-portfolio-showcase) | Next.js, React, TypeScript, SVG geometry, CI/CD | Source example and automated tests |
-| [Future Care Mobility](https://noah.vmco.be/) | Arduino Nano, custom PCBs, Nextion HMI, UART, SPI, CSV logging | Secondary-school capstone from 2023–2024 and a separate 2026 browser reconstruction |
+| [Future Care Mobility](https://github.com/VanmNoah/smart-wheelchair) | Arduino Nano, custom PCBs, Nextion HMI, UART, SPI, CSV logging | Secondary-school capstone from 2023–2024 and a separate 2026 browser reconstruction |
 
 ### Infrastructure and delivery
 
@@ -24,7 +24,7 @@ An interactive bilingual portfolio inspired by a printed circuit board. The engi
 
 ### Electronics and embedded systems
 
-Future Care Mobility explored wheelchair monitoring during the Electricity–Electronics secondary-school programme. The recovered report documents custom circuit boards, a touchscreen, battery monitoring and extended sensor experiments. The 2026 reconstruction uses synthetic telemetry and is not original firmware or a validated medical device.
+Future Care Mobility explored wheelchair monitoring during the Electricity–Electronics secondary-school programme. The recovered report documents custom circuit boards, a touchscreen, battery monitoring and extended sensor experiments. The public showcase includes original prototype photographs, an engineering review and six passing automated simulation tests. The 2026 reconstruction uses synthetic telemetry and is not original firmware or a validated medical device.
 
 ## Technical background
 
