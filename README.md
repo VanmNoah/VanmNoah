@@ -1,40 +1,34 @@
 # Noah Vanmullem
 
-**IT infrastructure, software development and electronics**
+**Junior IT infrastructure, software and electronics | Belgium**
 
-Based in Belgium. I enjoy solving technical problems, building practical systems and understanding how hardware and software work together.
+Technical background in electricity and electronics, ICT coursework and hands-on hosting experience. Interested in Linux, networking, cloud, DevOps and technical support, with a particular interest in hardware and software integration.
 
-[Explore my engineering portfolio](https://noah.vmco.be/)  
-[English profile](https://noah.vmco.be/profile)  
-[Nederlands profiel](https://noah.vmco.be/nl/profile)
+[Engineering portfolio](https://noah.vmco.be/) · [English profile](https://noah.vmco.be/profile) · [Nederlands profiel](https://noah.vmco.be/nl/profile)
 
-## Selected projects
+## Selected engineering projects
 
-### [Infrastructure Lab](https://github.com/VanmNoah/infrastructure-lab-showcase)
+| Project | Engineering focus | Evidence |
+| --- | --- | --- |
+| [Infrastructure Lab](https://github.com/VanmNoah/infrastructure-lab-showcase) | Linux, Docker, Nginx, monitoring, automated deployment | Architecture and operational examples |
+| [Engineering Portfolio](https://github.com/VanmNoah/engineering-portfolio-showcase) | Next.js, React, TypeScript, SVG geometry, CI/CD | Source example and automated tests |
+| [Future Care Mobility](https://noah.vmco.be/) | Arduino Nano, custom PCBs, Nextion HMI, UART, SPI, CSV logging | Secondary-school capstone from 2023–2024 and a separate 2026 browser reconstruction |
 
-A personal Linux environment for application hosting, container deployment, monitoring and security. The portfolio runs on this infrastructure alongside existing services. Releases are checked automatically before deployment.
+### Infrastructure and delivery
 
-Technologies. Ubuntu, Docker, Nginx, GitHub Actions, systemd, Uptime Kuma and Netdata.
+A personal Linux environment for containerized application hosting, monitoring and release automation. The portfolio is hosted alongside existing services. The public showcase documents the architecture without exposing private operational configuration.
 
-### Engineering Portfolio
+### Software engineering
 
-An interactive portfolio with circuit board navigation, a technical skills overview and bilingual content. The website includes a recruiter view and downloadable CVs.
+An interactive bilingual portfolio inspired by a printed circuit board. The engineering showcase includes a deterministic SVG trace generator and reproducible tests. The portfolio update verified on 1 December 2026 passed 42 desktop and mobile browser tests, TypeScript, production build and container smoke checks.
 
-Technologies. Next.js, React, TypeScript, Playwright and Docker.
+### Electronics and embedded systems
 
-The November 2026 production release passed 42 desktop and mobile browser tests. Public endpoint checks were completed successfully.
-
-### Smart Wheelchair
-
-A completed school project with an Arduino Nano, a custom circuit board and a touchscreen information interface. The original project displayed battery information, maintenance reminders and emergency notifications.
-
-A conceptual simulation is available in my portfolio. Original project documentation is being collected.
-
-The Infrastructure Lab showcase is public. Original application source and operational repositories remain private while documentation and disclosure are reviewed.
+Future Care Mobility explored wheelchair monitoring during the Electricity–Electronics secondary-school programme. The recovered report documents custom circuit boards, a touchscreen, battery monitoring and extended sensor experiments. The 2026 reconstruction uses synthetic telemetry and is not original firmware or a validated medical device.
 
 ## Technical background
 
-| Area | Technologies and experience |
+| Area | Practical exposure |
 | --- | --- |
 | Infrastructure | Linux, Windows, VMware, DNS, hosting |
 | Automation | Bash, Docker, GitHub Actions, systemd |
@@ -43,17 +37,14 @@ The Infrastructure Lab showcase is public. Original application source and opera
 | Data | MySQL, API development, Node.js |
 | Electronics | Arduino, microcontrollers, PCB design, hardware troubleshooting |
 
-## Practical experience
+## Experience and direction
 
-**Level27.** DNS migrations, customer hosting configuration and technical documentation.
+**Level27:** DNS migrations, hosting configuration and technical documentation.
 
-**Febelco.** Technical maintenance and troubleshooting in an automated logistics environment.
+**Febelco:** maintenance and fault finding in an automated logistics environment.
 
-**Team coordination and instruction.** Experience supporting colleagues and providing group instruction.
+**Education:** secondary-school diploma in electricity and electronics (2024); ICT coursework at UCLL, degree not completed.
 
-## What I am looking for
+Open to junior technical roles and training programmes in IT infrastructure, cloud, DevOps, networking, support, software and industrial IT. Availability by agreement.
 
-Junior technical opportunities in IT infrastructure, cloud, DevOps, networking, software development or embedded systems. I am open to training programmes and roles with room to develop my technical skills.
-
-[Connect on LinkedIn](https://www.linkedin.com/in/noah-vanm/)  
-[Visit my portfolio](https://noah.vmco.be/)
+[LinkedIn](https://www.linkedin.com/in/noah-vanm/) · [Portfolio](https://noah.vmco.be/)
